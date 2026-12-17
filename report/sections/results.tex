@@ -1,0 +1,106 @@
+\section{Results}
+
+\subsection{Savings curve}
+해가 하나로 정해진 18,892개 가운데 타원체 해의 주기가 같고 극 방향 차이가 $30^\circ$ 안에 드는 천체는 85.8\%였다.
+따라서 아무런 판정 없이 모든 볼록 탐색을 생략하면 14.2\%가 틀린 판정이 된다.
+그림~\ref{fig:savings}와 표~\ref{tab:savings}는 $P(|\Delta|<30^\circ)$가 높은 천체부터 생략했을 때의 결과이다.
+확률이 0.92 이상인 천체만 생략하면 전체의 62.8\%를 건너뛰면서 틀린 판정은 2.0\%였고, 틀린 판정을 5\%까지 받아들이면 82.7\%를 생략할 수 있었다.
+어느 생략 비율에서나 최종 모델은 기본 특징만 쓴 모델과 단일 특징 규칙보다 틀린 판정이 적었다.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_savings.png}
+  \caption{$\tau=30^\circ$에서 볼록 탐색을 생략하는 비율에 따른 틀린 판정의 비율. 빨간 선이 최종 모델이고, 검은 선은 기본 특징만 쓴 모델, 점선은 단일 특징 규칙과 무작위 선택이다.}
+  \label{fig:savings}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{$\tau=30^\circ$에서 생략 비율에 따른 틀린 판정의 비율과 그때의 확률 기준.}
+  \label{tab:savings}
+  \begin{tabular}{ccc}
+    \toprule
+    생략 비율 & 틀린 판정 & 확률 기준 $p^\ast$ \\
+    \midrule
+    50\% & 1.1\% & 0.95 \\
+    60\% & 1.7\% & 0.93 \\
+    62.8\% & 2.0\% & 0.92 \\
+    70\% & 2.8\% & 0.89 \\
+    82.7\% & 5.0\% & 0.77 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+$\tau=15^\circ$에서는 사정이 크게 달랐다.
+타원체 해가 $15^\circ$ 안에 드는 천체가 63.1\%뿐이어서, 틀린 판정을 2\% 이하로 지키면 7.2\%, 5\% 이하로 지키면 22.1\%만 생략할 수 있었다.
+
+\subsection{Performance over the tolerance}
+그림~\ref{fig:auc}는 허용 오차에 따른 판정의 AUC이다.
+최종 모델의 AUC는 $\tau=5^\circ$에서 0.764, $15^\circ$에서 0.825, $30^\circ$에서 0.916, $60^\circ$에서 0.960으로 허용 오차가 클수록 높았다.
+같은 구간에서 단일 특징 규칙은 0.580, 0.595, 0.724, 0.814에 그쳤다.
+하나의 분포 예측으로 모든 $\tau$의 판정을 얻었으므로, 이 곡선을 얻기 위해 모델을 다시 학습할 필요는 없었다.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/auc_vs_tau.png}
+  \caption{허용 오차 $\tau$에 따른 판정의 AUC.}
+  \label{fig:auc}
+\end{figure}
+
+\subsection{Contribution of the feature groups}
+기본 특징에 특징 묶음을 하나씩 더해 그래디언트 부스팅만으로 비교하였다(그림~\ref{fig:ablation}).
+중간 모델 특징을 더했을 때 $30^\circ$ AUC가 0.878에서 0.906으로 가장 크게 올랐다.
+Fisher 불확도와 극 $\chi^2$ 지도, 잔차 구조를 더했을 때는 0.879에서 0.880으로 거의 변화가 없었고, 재표본 특징은 0.885로 조금 올랐다.
+모든 특징을 쓴 그래디언트 부스팅은 0.909였고, 여기에 인공신경망을 평균한 최종 모델은 0.916이었다.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/ablation.png}
+  \caption{기본 특징에 각 특징 묶음을 더했을 때의 AUC. 진한 막대가 $\tau=30^\circ$, 연한 막대가 $\tau=15^\circ$이다.}
+  \label{fig:ablation}
+\end{figure}
+
+\subsection{Size of the training set}
+기본 특징만 쓴 그래디언트 부스팅을 학습 천체의 수를 바꾸어 다시 평가하였다(그림~\ref{fig:learning}).
+학습 천체가 1,000개에서 3,000개, 10,000개, 26,423개로 늘어나는 동안 $30^\circ$ AUC는 0.802, 0.844, 0.864, 0.878로 계속 올랐고 아직 포화되지 않았다.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/learning_curve.png}
+  \caption{학습에 쓴 천체 수에 따른 AUC(기본 특징).}
+  \label{fig:learning}
+\end{figure}
+
+\subsection{Correction and calibration}
+분위수 모델이 예측한 $\Delta$의 중앙값을 타원체 해에 더해 보정하면, 볼록 해와의 극 황위 차이의 평균 절댓값이 $15.7^\circ$에서 $11.2^\circ$로, 축비 $a/b$ 차이는 0.147에서 0.096으로 줄었다(그림~\ref{fig:correction}).
+반면 극 황경 차이는 $30.8^\circ$에서 $29.8^\circ$로 거의 줄지 않았는데, 희소 측광에서 황경이 거울 극 문제와 얽혀 있기 때문으로 보인다.
+극 방향 차이에 대해 예측한 분포에서 잡은 50\%, 80\%, 90\% 예측 구간은 실제로도 각각 49.5\%, 80.2\%, 90.2\%의 천체를 포함하였다.
+그림~\ref{fig:calibration}은 판정 확률이 맞는지를 확인한 것으로, 예측 확률과 실제 비율이 두 허용 오차 모두에서 대각선을 따라간다.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.49\textwidth]{figures/correction_beta.png}\hfill
+  \includegraphics[width=0.49\textwidth]{figures/correction_ab.png}
+  \caption{예측한 $\Delta$ 중앙값으로 보정하기 전(회색)과 후(파란색)의 극 황위 차이(왼쪽)와 축비 차이(오른쪽) 분포.}
+  \label{fig:correction}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.75\columnwidth]{figures/calibration.png}
+  \caption{예측 확률 $P(|\Delta|<\tau)$와 실제로 $\tau$ 안에 든 천체 비율의 비교.}
+  \label{fig:calibration}
+\end{figure}
+
+\subsection{Two examples}
+9327번 소행성은 TESS를 포함한 관측점 2,422개를 가진 천체로, 타원체 해의 주기는 20.2097시간, 축비 $a/b$는 1.95였다.
+최종 모델의 $P(|\Delta|<30^\circ)$는 0.986이었고, 실제 볼록 해와의 극 방향 차이는 $3.3^\circ$로 판정이 맞았다.
+반면 498번 Tokio는 $P=0.04$로 볼록 탐색이 필요한 천체로 판정되었는데, 실제로 두 해는 주기부터 달랐다.
+
+\subsection{Computational cost}
+타원체 역산은 소행성 하나에 약 0.5초, 불확실성과 $\chi^2$ 지도 특징은 약 0.04초, 중간 모델은 약 0.24초가 걸렸다(RTX 5090).
+비교를 위해 공개된 볼록 역산 프로그램(DAMIT의 \texttt{period\_scan}\cite{damit})을 9327번 소행성의 같은 자료에 CPU 코어 하나로 돌렸다.
+시험 주기 하나를 푸는 데 7.0초가 걸렸고, 찾은 주기 20.20987시간은 볼록 해 20.20969시간과 소수점 아래 넷째 자리까지 일치하였다.
+이 소행성의 관측 기간은 3,353일이므로 넓은 범위를 탐색하려면 시험 주기가 약 10만 개 필요하며, 이는 코어 하나로 약 8일에 해당한다.
+같은 장비로 잰 값이 아니므로 직접적인 배수 비교는 어렵지만, 판정에 드는 시간은 볼록 탐색에 비해 무시할 만하다.
+Ďurech와 Hanuš(2026)의 계산 시간(반년)을 기준으로 어림하면, $\tau=30^\circ$에서 틀린 판정 2\% 이하로 63\%를 생략할 때 전체 계산 시간은 약 2개월 남짓으로 줄어든다.

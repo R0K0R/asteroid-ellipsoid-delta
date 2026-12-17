@@ -1,0 +1,41 @@
+\documentclass[a4paper,10pt,twocolumn]{article}
+\usepackage[T1]{fontenc}
+\usepackage{kotex}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[margin=18mm,columnsep=7mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\figurename}{그림}
+\renewcommand{\tablename}{표}
+\renewcommand{\abstractname}{초록}
+\renewcommand{\refname}{참고문헌}
+
+\title{타원체 해의 오차 예측을 통한 소행성 광도곡선 역산의 효율화\\[4pt]
+  \large Predicting the Error of Ellipsoid Solutions for Efficient Asteroid Lightcurve Inversion}
+\author{일반천문학 2026-2 Term Project\\이호준, 오찬솔, 강효신}
+\date{}
+
+\begin{document}
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \maketitle
+    \input{sections/abstract}
+    \vspace{1em}
+  \end{@twocolumnfalse}
+]
+
+\input{sections/intro}
+\input{sections/method}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\input{sections/refs}
+
+\onecolumn
+\input{sections/appendix}
+
+\end{document}
