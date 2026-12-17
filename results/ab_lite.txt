@@ -1,0 +1,11 @@
+[lite]   X = np.array([[r["features"].get(k, np.nan) for k in names] for r in recs], np.float32)
+[lite] 54 features
+[lite] [gbt] 26423 asteroids (7531 partial)
+[lite]   dlogP         n= 26423 pinball 0.008543  MAE 0.02395 -> 0.02257  coverage 50/80/90: 0.50/0.80/0.90
+[lite]   dbeta         n= 26423 pinball 4.037  MAE 15.71 -> 11.18  coverage 50/80/90: 0.50/0.80/0.90
+[lite]   dab           n= 18892 pinball 0.0347  MAE 0.1471 -> 0.09877  coverage 50/80/90: 0.50/0.80/0.91
+[lite]   pole<10   ok 0.44  Δ-derived AUC 0.788 missed@45% 0.328 (mean p 0.43, Brier 0.186)   | hist AUC 0.791 missed@45% 0.325 (mean p 0.44, Brier 0.186)
+[lite]   pole<15   ok 0.63  Δ-derived AUC 0.810 missed@45% 0.146 (mean p 0.61, Brier 0.167)   | hist AUC 0.814 missed@45% 0.143 (mean p 0.64, Brier 0.166)
+[lite]   pole<20   ok 0.74  Δ-derived AUC 0.831 missed@45% 0.070 (mean p 0.71, Brier 0.132)   | hist AUC 0.842 missed@45% 0.065 (mean p 0.75, Brier 0.129)
+[lite]   pole<30   ok 0.86  Δ-derived AUC 0.886 missed@45% 0.021 (mean p 0.83, Brier 0.077)   | hist AUC 0.906 missed@45% 0.012 (mean p 0.86, Brier 0.072)
+[lite]   pole<45   ok 0.91  Δ-derived AUC 0.923 missed@45% 0.004 (mean p 0.90, Brier 0.047)   | hist AUC 0.946 missed@45% 0.001 (mean p 0.92, Brier 0.043)

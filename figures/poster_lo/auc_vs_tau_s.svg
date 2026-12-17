@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="150mm" height="113mm" viewBox="0 0 15000 11300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" stroke-width="28.222" stroke-linejoin="round" xml:space="preserve">
+ <path fill="rgb(255,255,255)" stroke="none" d="M 7487,11236 L -13,11236 -13,-13 14986,-13 14986,11236 7487,11236 Z "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,6379 L 2877,6379 "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,5475 L 2877,5475 "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,4571 L 2877,4571 "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,3666 L 2877,3666 "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,2762 L 2877,2762 "/>
+ <path fill="none" stroke="rgb(230,230,230)" stroke-linejoin="round" d="M 14391,1858 L 2877,1858 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2877,6529 L 2877,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2877,6529 L 2877,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 4796,6529 L 4796,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 4796,6529 L 4796,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 6715,6529 L 6715,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 6715,6529 L 6715,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 8633,6529 L 8633,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 8633,6529 L 8633,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 10552,6529 L 10552,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 10552,6529 L 10552,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12471,6529 L 12471,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 12471,6529 L 12471,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 14391,6529 L 14391,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 14391,6529 L 14391,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2877,6379 L 14391,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,6379 L 2877,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,6379 L 2877,6379 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,5475 L 2877,5475 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,5475 L 2877,5475 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,4571 L 2877,4571 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,4571 L 2877,4571 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,3666 L 2877,3666 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,3666 L 2877,3666 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,2762 L 2877,2762 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,2762 L 2877,2762 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,1858 L 2877,1858 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2727,1858 L 2877,1858 "/>
+ <path fill="none" stroke="rgb(179,179,179)" stroke-linejoin="round" d="M 2877,6379 L 2877,1858 "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-width="80" stroke-linejoin="round" stroke-dasharray="27,27,27,27" d="M 3836,5655 L 4316,5646 4796,5691 5275,5691 5755,5520 6715,5177 7673,4724 8633,4354 10552,3838 11512,3702 14391,3540 "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 3711,5780 L 3961,5780 3836,5531 3711,5780 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 3711,5780 L 3961,5780 3836,5531 3711,5780 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 4191,5771 L 4441,5771 4316,5522 4191,5771 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 4191,5771 L 4441,5771 4316,5522 4191,5771 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 4671,5816 L 4921,5816 4796,5567 4671,5816 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 4671,5816 L 4921,5816 4796,5567 4671,5816 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 5150,5816 L 5400,5816 5275,5567 5150,5816 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 5150,5816 L 5400,5816 5275,5567 5150,5816 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 5630,5644 L 5880,5644 5755,5395 5630,5644 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 5630,5644 L 5880,5644 5755,5395 5630,5644 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 6590,5302 L 6840,5302 6715,5052 6590,5302 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 6590,5302 L 6840,5302 6715,5052 6590,5302 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 7548,4849 L 7798,4849 7673,4599 7548,4849 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 7548,4849 L 7798,4849 7673,4599 7548,4849 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 8508,4479 L 8758,4479 8633,4229 8508,4479 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 8508,4479 L 8758,4479 8633,4229 8508,4479 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 10427,3963 L 10677,3963 10552,3713 10427,3963 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 10427,3963 L 10677,3963 10552,3713 10427,3963 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 11387,3827 L 11637,3827 11512,3577 11387,3827 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 11387,3827 L 11637,3827 11512,3577 11387,3827 Z "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 14266,3665 L 14516,3665 14391,3415 14266,3665 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 14266,3665 L 14516,3665 14391,3415 14266,3665 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-width="80" stroke-linejoin="round" d="M 3836,4272 L 4316,4091 4796,3956 5275,3847 5755,3748 6715,3513 7673,3205 8633,2961 10552,2726 11512,2644 14391,2599 "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 3711,4147 L 3711,4397 3961,4397 3961,4147 3711,4147 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 3711,4147 L 3711,4397 3961,4397 3961,4147 3711,4147 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 4191,3966 L 4191,4216 4441,4216 4441,3966 4191,3966 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 4191,3966 L 4191,4216 4441,4216 4441,3966 4191,3966 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 4671,3831 L 4671,4081 4921,4081 4921,3831 4671,3831 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 4671,3831 L 4671,4081 4921,4081 4921,3831 4671,3831 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 5150,3722 L 5150,3972 5400,3972 5400,3722 5150,3722 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 5150,3722 L 5150,3972 5400,3972 5400,3722 5150,3722 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 5630,3623 L 5630,3873 5880,3873 5880,3623 5630,3623 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 5630,3623 L 5630,3873 5880,3873 5880,3623 5630,3623 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 6590,3388 L 6590,3638 6840,3638 6840,3388 6590,3388 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 6590,3388 L 6590,3638 6840,3638 6840,3388 6590,3388 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 7548,3080 L 7548,3330 7798,3330 7798,3080 7548,3080 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 7548,3080 L 7548,3330 7798,3330 7798,3080 7548,3080 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 8508,2836 L 8508,3086 8758,3086 8758,2836 8508,2836 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 8508,2836 L 8508,3086 8758,3086 8758,2836 8508,2836 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 10427,2601 L 10427,2851 10677,2851 10677,2601 10427,2601 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 10427,2601 L 10427,2851 10677,2851 10677,2601 10427,2601 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 11387,2519 L 11387,2769 11637,2769 11637,2519 11387,2519 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 11387,2519 L 11387,2769 11637,2769 11637,2519 11387,2519 Z "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 14266,2474 L 14266,2724 14516,2724 14516,2474 14266,2474 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 14266,2474 L 14266,2724 14516,2724 14516,2474 14266,2474 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-width="80" stroke-linejoin="round" d="M 3836,3992 L 4316,3811 4796,3675 5275,3540 5755,3440 6715,3169 7673,2889 8633,2617 10552,2355 11512,2274 14391,2219 "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 3711,3867 L 3711,4117 3961,4117 3961,3867 3711,3867 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 3711,3867 L 3711,4117 3961,4117 3961,3867 3711,3867 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 4191,3686 L 4191,3936 4441,3936 4441,3686 4191,3686 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 4191,3686 L 4191,3936 4441,3936 4441,3686 4191,3686 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 4671,3550 L 4671,3800 4921,3800 4921,3550 4671,3550 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 4671,3550 L 4671,3800 4921,3800 4921,3550 4671,3550 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 5150,3415 L 5150,3665 5400,3665 5400,3415 5150,3415 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 5150,3415 L 5150,3665 5400,3665 5400,3415 5150,3415 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 5630,3315 L 5630,3565 5880,3565 5880,3315 5630,3315 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 5630,3315 L 5630,3565 5880,3565 5880,3315 5630,3315 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 6590,3044 L 6590,3294 6840,3294 6840,3044 6590,3044 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 6590,3044 L 6590,3294 6840,3294 6840,3044 6590,3044 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 7548,2764 L 7548,3014 7798,3014 7798,2764 7548,2764 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 7548,2764 L 7548,3014 7798,3014 7798,2764 7548,2764 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 8508,2492 L 8508,2742 8758,2742 8758,2492 8508,2492 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 8508,2492 L 8508,2742 8758,2742 8758,2492 8508,2492 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 10427,2230 L 10427,2480 10677,2480 10677,2230 10427,2230 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 10427,2230 L 10427,2480 10677,2480 10677,2230 10427,2230 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 11387,2149 L 11387,2399 11637,2399 11637,2149 11387,2149 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 11387,2149 L 11387,2399 11637,2399 11637,2149 11387,2149 Z "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 14266,2094 L 14266,2344 14516,2344 14516,2094 14266,2094 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 14266,2094 L 14266,2344 14516,2344 14516,2094 14266,2094 Z "/>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2730" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="293" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">0</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4502" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">10</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6421" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">20</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8339" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">30</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10258" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">40</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12177" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">50</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14097" y="7238"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="587" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">60</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1893" y="6604"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="734" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">0.5</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1893" y="4796"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="734" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">0.7</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1893" y="2987"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="734" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">0.9</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4229" y="1294"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="706px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="6515" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">허용 오차별 판정 성능</tspan></tspan></tspan></text>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-width="80" stroke-linejoin="round" d="M 1582,9871 L 3182,9871 "/>
+ <path fill="rgb(31,78,156)" stroke="none" d="M 2223,9713 L 2223,10030 2540,10030 2540,9713 2223,9713 Z "/>
+ <path fill="none" stroke="rgb(31,78,156)" stroke-linejoin="round" d="M 2223,9713 L 2223,10030 2540,10030 2540,9713 2223,9713 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-width="80" stroke-linejoin="round" d="M 7660,9871 L 9260,9871 "/>
+ <path fill="rgb(127,167,217)" stroke="none" d="M 8301,9713 L 8301,10030 8618,10030 8618,9713 8301,9713 Z "/>
+ <path fill="none" stroke="rgb(127,167,217)" stroke-linejoin="round" d="M 8301,9713 L 8301,10030 8618,10030 8618,9713 8301,9713 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-width="80" stroke-linejoin="round" stroke-dasharray="27,27,27,27" d="M 1582,10745 L 3182,10745 "/>
+ <path fill="rgb(140,140,140)" stroke="none" d="M 2223,10904 L 2540,10904 2382,10587 2223,10904 Z "/>
+ <path fill="none" stroke="rgb(140,140,140)" stroke-linejoin="round" d="M 2223,10904 L 2540,10904 2382,10587 2223,10904 Z "/>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3298" y="10096"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="465" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">Δ </tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1092" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">모델 </tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="178" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">(</tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2095" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">전체 특징</tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="178" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">)</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9376" y="10096"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="465" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">Δ </tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1092" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">모델 </tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="178" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">(</tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2095" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">기본 특징</tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="178" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">)</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3298" y="10970"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="529px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="3217" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">단일 특징 규칙</tspan></tspan></tspan></text>
+ <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6108" y="8464"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="600px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="3276" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">극 허용 오차 </tspan><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="600px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1085" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">τ (°)</tspan></tspan></tspan></text>
+ <text class="SVGTextShape" transform="rotate(-90 1279 5227)"><tspan class="TextParagraph"><tspan class="TextPosition" x="1279" y="5227"><tspan font-family="Noto Sans CJK KR, sans-serif" font-size="600px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1197" fill="rgb(51,51,51)" stroke="none" style="white-space: pre">AUC</tspan></tspan></tspan></text>
+</svg>

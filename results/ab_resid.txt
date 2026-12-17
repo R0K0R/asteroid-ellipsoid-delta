@@ -1,0 +1,11 @@
+[resid]   X = np.array([[r["features"].get(k, np.nan) for k in names] for r in recs], np.float32)
+[resid] 56 features
+[resid] [gbt] 26423 asteroids (7531 partial)
+[resid]   dlogP         n= 26423 pinball 0.008547  MAE 0.02395 -> 0.0226  coverage 50/80/90: 0.50/0.81/0.90
+[resid]   dbeta         n= 26423 pinball 4.224  MAE 15.71 -> 11.62  coverage 50/80/90: 0.50/0.80/0.90
+[resid]   dab           n= 18892 pinball 0.03492  MAE 0.1471 -> 0.09932  coverage 50/80/90: 0.50/0.80/0.90
+[resid]   pole<10   ok 0.44  Δ-derived AUC 0.767 missed@45% 0.345 (mean p 0.43, Brier 0.195)   | hist AUC 0.768 missed@45% 0.345 (mean p 0.44, Brier 0.196)
+[resid]   pole<15   ok 0.63  Δ-derived AUC 0.785 missed@45% 0.165 (mean p 0.61, Brier 0.177)   | hist AUC 0.791 missed@45% 0.159 (mean p 0.63, Brier 0.176)
+[resid]   pole<20   ok 0.74  Δ-derived AUC 0.808 missed@45% 0.082 (mean p 0.72, Brier 0.141)   | hist AUC 0.817 missed@45% 0.079 (mean p 0.75, Brier 0.139)
+[resid]   pole<30   ok 0.86  Δ-derived AUC 0.861 missed@45% 0.026 (mean p 0.83, Brier 0.085)   | hist AUC 0.879 missed@45% 0.018 (mean p 0.86, Brier 0.081)
+[resid]   pole<45   ok 0.91  Δ-derived AUC 0.887 missed@45% 0.011 (mean p 0.89, Brier 0.055)   | hist AUC 0.912 missed@45% 0.005 (mean p 0.91, Brier 0.052)
